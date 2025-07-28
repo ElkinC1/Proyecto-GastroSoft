@@ -137,6 +137,8 @@ def coprincipal_1 ():
                             return
                         else:
                              import empleados 
+import utils.transport
+import utils.session
                              empleados.funcion_interfaz_de_empleado(Interfaz_Staff,usuario1)
                              messagebox.showinfo("Éxito", f"Ingreso correcto Don empleado.")
                              usuario.delete(0, tk.END)
